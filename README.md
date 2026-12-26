@@ -8,7 +8,8 @@ Este repositorio contiene **únicamente los instaladores oficiales de Poma AI pa
 
 | Versión | Estado | Archivo instalador | Descarga directa |
 | :--- | :--- | :--- | :--- |
-| **v0.4.1** | **Última versión** | `Poma_AI_v0.4.1_Windows_x64_Setup.exe` | [Descargar v0.4.1](https://github.com/danielnunezfernandez1-gif/poma-ai-installers/raw/main/installers/Poma_AI_v0.4.1_Windows_x64_Setup.exe) |
+| **v0.4.2** | **Última versión** | `Poma_AI_v0.4.2_Windows_x64_Setup.exe` | [Descargar v0.4.2](https://github.com/danielnunezfernandez1-gif/poma-ai-installers/raw/main/installers/Poma_AI_v0.4.2_Windows_x64_Setup.exe) |
+| **v0.4.1** | Anterior | `Poma_AI_v0.4.1_Windows_x64_Setup.exe` | [Descargar v0.4.1](https://github.com/danielnunezfernandez1-gif/poma-ai-installers/raw/main/installers/Poma_AI_v0.4.1_Windows_x64_Setup.exe) |
 | **v0.4.0** | Anterior | `Poma_AI_v0.4.0_Windows_x64_Setup.exe` | [Descargar v0.4.0](https://github.com/danielnunezfernandez1-gif/poma-ai-installers/raw/main/installers/Poma_AI_v0.4.0_Windows_x64_Setup.exe) |
 | **v0.3.3** | Anterior | `Poma_AI_v0.3.3_Windows_x64_Setup.exe` | [Descargar v0.3.3](https://github.com/danielnunezfernandez1-gif/poma-ai-installers/raw/main/installers/Poma_AI_v0.3.3_Windows_x64_Setup.exe) |
 | **v0.3.2** | Anterior | `Poma_AI_v0.3.2_Windows_x64_Setup.exe` | [Descargar v0.3.2](https://github.com/danielnunezfernandez1-gif/poma-ai-installers/raw/main/installers/Poma_AI_v0.3.2_Windows_x64_Setup.exe) |
